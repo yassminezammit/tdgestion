@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudentApp</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="navbar">
+        <div class="logo"> <img src="logo.png" alt="Logo Polytech"> StudentApp
+        </div>
+        <div class="nav">
+            <a href="#">Accueil</a>
+            <a href="#">Contact</a>
+            <a href="https://www.u-bourgogne.fr" target="_blank">Université de Bourgogne</a>
+        </div>
+    </div>
+    <!-- CONTENU -->
+    <div class="main">
+        <!-- TABLEAU À GAUCHE -->
+        <div class="tableau">
+            <h2>Liste des étudiants</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th> Nom</th>
+                        <th> Email</th>
+                        <th> Filiére</th>
+                        <th> Note</th>
+                        <th> Action</th>
+
+                    </tr>
+                </thead>
+                <tbody id="tbody">
+                    <tr>
+                        <td>yasmine</td>
+                        <td>yassmine00@gmail.com</td>
+                        <td>info</td>
+                        <td>18</td>
+                        <td><button onclick="supprimerLigne(this)">Supprimer</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="form">
+            <h2>Ajouter un etudiant</h2>
+            <form id="monForm">
+                <label>Nom</label>
+                <input type="text" id="nom" placeholder="Nom complet">
+                <label>email</label>
+                <input type="email" id="email" placeholder="nom complet">
+                <label>filiére</label>
+                <select id="filiere">
+                    <option>info</option>
+                    <option>electonique</option>
+                    <option>matériaux</option>
+
+                </select>
+                <label>Note</label>
+                <input type="number" id="note">
+                <button type="submit">Ajouter</button>
+                <button type="reset">Effacer</button>
+
+
+            </form>
+        </div>
+
+    </div>
+    <div class="footer"> studentapp-polytech dijon</div>
+    <script src="script.js"></script>
+
+
+
+</body>
+
+</html>
